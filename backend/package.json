@@ -1,0 +1,31 @@
+{
+  "name": "fillr-backend",
+  "version": "1.0.0",
+  "description": "Backend API for Fillr, a form-autofill app",
+  "main": "src/server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon -e js,mjs,cjs,json,env src/server.js",
+    "migrate": "node migrations/migrate.js",
+    "seed:admin": "node scripts/seed-admin.js",
+    "test": "node --test tests/"
+  },
+  "license": "UNLICENSED",
+  "dependencies": {
+    "bcrypt": "^5.1.1",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "express-rate-limit": "^7.4.0",
+    "express-validator": "^7.2.0",
+    "helmet": "^7.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "morgan": "^1.10.0",
+    "pg": "^8.12.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4",
+    "supertest": "^7.0.0"
+  }
+}
